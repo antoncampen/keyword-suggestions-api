@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.antoncampen/keyword-suggestions-api",
+  "title": "Keyword Suggestions",
+  "description": "Autocomplete keywords from Google, YouTube, Bing, Amazon, DuckDuckGo with intent and score",
+  "repository": {
+    "url": "https://github.com/antoncampen/keyword-suggestions-api",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/antoncampen/keyword-suggestions",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=antoncampen/keyword-suggestions",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: \"Bearer <your Apify API token>\" (Apify Console > Settings > API & Integrations). Clients that support OAuth can omit it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
